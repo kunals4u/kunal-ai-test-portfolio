@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kunal Singh - Lead SDET and AI Test Automation Professional">
+  <title>Kunal Singh | AI Test Automation Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111a2e;
+      --text: #f4f7fb;
+      --muted: #aab6c8;
+      --accent: #5ee1b6;
+      --border: #26324a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { width: min(1100px, 90%); margin: auto; }
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(11,17,32,.95);
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+    nav .container {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo { font-size: 1.25rem; font-weight: bold; color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--accent); }
+    section { padding: 80px 0; }
+    .hero { min-height: 82vh; display: grid; align-items: center; }
+    .hero h1 { font-size: clamp(2.7rem, 7vw, 5.4rem); line-height: 1; margin: 0 0 18px; }
+    .hero h1 span, .section-label { color: var(--accent); }
+    .hero h2 { color: var(--muted); max-width: 800px; font-weight: 500; }
+    .hero p { max-width: 760px; color: var(--muted); font-size: 1.05rem; }
+    .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 1px solid var(--accent);
+    }
+    .button.primary { background: var(--accent); color: #07120f; }
+    .button.secondary { color: var(--accent); }
+    h2.section-title { font-size: 2.2rem; margin: 8px 0 28px; }
+    .about, .contact-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px;
+    }
+    .about p { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .card h3 { margin-top: 0; }
+    .card p, .card li { color: var(--muted); }
+    .tag {
+      display: inline-block;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: .78rem;
+      margin: 3px 3px 3px 0;
+    }
+    .project-link { color: var(--accent); font-weight: bold; text-decoration: none; }
+    .contact-links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+    footer { border-top: 1px solid var(--border); padding: 25px 0; color: var(--muted); text-align: center; }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 11px; font-size: .86rem; }
+      section { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo">Kunal Singh</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="section-label">Lead SDET · AI Test Engineering</div>
+        <h1>Building smarter<br><span>test automation.</span></h1>
+        <h2>Playwright, Selenium, API testing, CI/CD and AI-assisted quality engineering.</h2>
+        <p>
+          I am Kunal Singh, a Lead Automation SDET and Test Architect with 14+ years
+          of experience designing enterprise-grade automation frameworks across web,
+          API, mobile, performance and cloud-native platforms.
+        </p>
+        <div class="buttons">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-label">About</div>
+        <h2 class="section-title">Quality engineering at scale</h2>
+        <div class="about">
+          <p>
+            My experience includes Playwright, Selenium, Java, Python, JavaScript,
+            TypeScript, REST Assured, Karate, Postman, JMeter, Jenkins, TeamCity,
+            Azure DevOps, Docker and Kubernetes.
+          </p>
+          <p>
+            My current focus is agentic AI, Playwright MCP, prompt engineering,
+            AI-generated tests, intelligent failure analysis and scalable automation architecture.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-label">Skills</div>
+        <h2 class="section-title">Technical expertise</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Automation</h3>
+            <span class="tag">Playwright</span>
+            <span class="tag">Selenium</span>
+            <span class="tag">WebDriverIO</span>
+            <span class="tag">Cucumber</span>
+          </div>
+          <div class="card">
+            <h3>Programming</h3>
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+          </div>
+          <div class="card">
+            <h3>API & DevOps</h3>
+            <span class="tag">REST Assured</span>
+            <span class="tag">Postman</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">GitHub Actions</span>
+          </div>
+          <div class="card">
+            <h3>AI Testing</h3>
+            <span class="tag">GitHub Copilot</span>
+            <span class="tag">Playwright MCP</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">LLM Testing</span>
+          </div>
+          <div class="card">
+            <h3>Cloud & Data</h3>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">GCP</span>
+            <span class="tag">SQL</span>
+          </div>
+          <div class="card">
+            <h3>Leadership</h3>
+            <span class="tag">Test Strategy</span>
+            <span class="tag">Architecture</span>
+            <span class="tag">Mentoring</span>
+            <span class="tag">Release Quality</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">Featured AI testing work</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>AI-Ready Playwright Framework</h3>
+            <p>Scalable UI and API automation framework with reusable fixtures, page objects, reporting, parallel runs and CI/CD integration.</p>
+            <a class="project-link" href="#">Add GitHub link →</a>
+          </article>
+          <article class="card">
+            <h3>AI Test Case Generator</h3>
+            <p>Generates test scenarios, edge cases and starter Playwright scripts from user stories and acceptance criteria.</p>
+            <a class="project-link" href="#">Add GitHub link →</a>
+          </article>
+          <article class="card">
+            <h3>Intelligent Failure Analyzer</h3>
+            <p>Uses logs, screenshots and traces to classify test failures and recommend likely root causes and debugging actions.</p>
+            <a class="project-link" href="#">Add GitHub link →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="section-label">Contact</div>
+          <h2 class="section-title">Let’s connect</h2>
+          <p>Replace the placeholder links below with your actual email, LinkedIn and GitHub profile before publishing.</p>
+          <div class="contact-links">
+            <a class="button secondary" href="mailto:your.email@example.com">Email</a>
+            <a class="button secondary" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a class="button secondary" href="https://github.com/" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Kunal Singh · AI Test Automation Portfolio</div>
+  </footer>
+</body>
+</html>
